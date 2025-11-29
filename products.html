@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel ="stylesheet" href = "style.css">
+</head>
+<body>
+    <header>
+        <div id = "user-display">Welcome, Prabhav Sinha</div>
+        <h1 id="one">🛒My Shop</h1>
+        <nav>
+        <a href = "index.html">HOME</a>
+        <a href = "products.html">PRODUCTS</a>
+        <a href = "cart.html">CART</a>
+    </nav>
+    </header>
+    <div class="main">
+        <div class="first">
+        <img src ="chat.png" width="250px" height="250px" alt="shopping image">
+        <h3 id="name1">SmartPhones section</h3>
+        <p id="p1">23 Items</p>
+        <a href ="smartphones.html">
+        <button onclick="BuySmartphones('Anniversary gift',50)" id="btn1">Buy Smartphones</button>
+        </a>
+        </div>
+        <div class="second">
+        <img src ="guitar.png" width="250px" height="250px" alt="guitar image">
+        <h3 id="name1">Guitar section</h3>
+        <p id="p1">15 items</p>
+        <a href = "guitars.html">
+        <button onclick="addToCart('Guitar',150)" id="btn1">Buy Guitars</button>
+        </a>
+        </div>
+        <div class="third">
+        <img src ="basketball-jersey.png" width="250px" height="250px" alt="barca image">
+        <h3 id="name1">Jersey's section</h3>
+        <p id="p1">25 items</p>
+        <a href = "jerseys.html">
+        <button onclick="addTocart('Barca Jersey',499)" id="btn1">Buy Jersey's</button>
+        </a>
+        </div>
+    </div>
+    
+    <footer>
+        <p>@ 2025 myshop. All rights reserved</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel ="stylesheet" href = "style.css">
+</head>
+<body>
+    <header>
+        <!--adding username display-->
+        <div id = "user-display">Welcome, Prabhav Sinha</div>
+        <h1 id="one">🛒My Shop</h1>
+    <nav>
+        <a href = "index1.html">HOME</a>
+        <a href = "products.html">PRODUCTS</a>
+        <a href = "cart.html">CART</a>
+    </nav>
+    </header>
+    <section class="home">
+        <h2>Welcome to My Shop!</h2>
+        <p>Your one-stop shop for all your needs. Browse our products and add them to your cart.</p>
+    </section>
+    <section class = "highlights">
+        <h2>We are best in the business!</h2>
+        <ul>
+            <li>✔️High Quality Products</li>
+            <li>✔️Best prices guranteed</li>
+            <li>✔️Fast and secure delivery</li>
+            <li>✔️24/7 Customer Support</li>
+            <li>✔️Easy Returns & refunds</li>
+        </ul>
+    </section>
+    <footer>
+        <p>@ 2025 myshop. All rights reserved</p>
+    </footer>
+    <script>
+        let user = localStorage.getItem("loginUSer");
+
+        if(user){
+            document.getElementById("user-display").innerText = "Welcome, "+ user;
+        }
+    </script>
+</body>
+</html>

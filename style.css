@@ -1,0 +1,146 @@
+body{
+    border: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: burlywood;
+}
+header{
+    background-color:black;
+    color:white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a{
+    color: white;
+    margin: 0px 20px;
+    text-decoration: underline;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 30px;
+    gap:30px;
+}
+.first, .second, .third{
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 3px 6px 9px rgb(0, 0, 0.1);
+}
+#bc{
+    text-align: center;
+    font-size: 25px;
+    color: blueviolet;
+    font-weight: bold;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align:center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+}
+.main{
+    background-color: rgb(237,222,179);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.btn{
+    display: inline-block;
+    background-color: rgb(173, 176, 175);
+    color: blueviolet;
+    border-radius: 15px;
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+#p1{
+    color:black;
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+}
+#btn1{
+    border-radius: 20px;
+    background-color: burlywood;
+    border-width: 0px;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    
+}
+button{
+    transition: background-color 0.3s ease, transform 0.3s ease;
+   
+}
+button:hover{
+    background-color: lightslategray;
+     transform: scale(1.2);
+}
+button:active{
+    background-color: aquamarine;
+   }
+   #one{
+    -webkit-text-stroke: 0.65px red;
+   }
+.home{
+    margin-top:100px;
+    text-align: center;
+    background-color: paleturquoise;
+    padding :20px;
+    border-radius:10px;
+   }
+.home h2{
+    text-decoration: underline;
+    font-size: 40px;
+   }
+.home p{
+    font-size: 20px;
+    font-style: italic;
+}
+#name1{
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    text-decoration: underline;
+}
+.cart-container{
+    text-align:center;
+    background-color: rgb(223,194,249);
+    display: block;
+    align-items: center;
+    padding: 20px
+}
+.highlights{
+    background: lightcyan;
+    padding:40px;
+    margin: 60px auto;
+    text-align: center;
+    width: 80%;
+    border-radius:12px;
+    border-width: 5px;
+    border-style: solid;
+}
+.highlights ul{
+    list-style: none;
+}
+.highlights ul li{
+    font-size: 18px;
+    padding: 8px 0;
+}
+#user-display{
+position: fixed;
+right: 20px;
+top:20px;
+font-weight:bold;
+}

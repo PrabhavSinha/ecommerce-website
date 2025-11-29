@@ -1,2 +1,2 @@
 # ecommerce-website
-A website which lets you buys stuff you wish toh buy.
+A website which lets you buy stuff you wish toh buy.
